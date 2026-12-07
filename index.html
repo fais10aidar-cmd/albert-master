@@ -101,23 +101,14 @@
     .cta-footer p { color: #ffd9d5; font-size: 17px; margin-bottom: 12px; }
     .cta-phone { display: inline-block; color: #ffffff; font-size: 22px; font-weight: 900; text-decoration: none; margin-bottom: 20px; }
     .btn-white { background: #ffffff; color: #111111; border: none; padding: 15px 28px; border-radius: 10px; font-weight: 800; font-size: 16px; cursor: pointer; text-decoration: none; display: inline-block; }
+    .phones-block { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.35); border-radius: 12px; padding: 16px 20px; max-width: 420px; margin: 16px auto 0; }
+    .phones-block .phones-title { font-size: 13px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: #ffd9d5; margin-bottom: 6px; text-align: center; }
+    .phone-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; color: #ffffff; text-decoration: none; font-size: 18px; font-weight: 800; padding: 9px 0; border-bottom: 1px dashed rgba(255,255,255,0.35); }
+    .phone-row:last-child { border-bottom: none; }
+    .phone-row .phone-label { color: #ffd9d5; font-size: 13px; font-weight: 700; }
 
     footer { background: #111111; color: #9a9a9a; text-align: center; padding: 24px 0; font-size: 14px; }
 
-    /* Модальное окно */
-    .modal { display: none; position: fixed; inset: 0; background: rgba(15,23,42,0.6); z-index: 100; align-items: center; justify-content: center; padding: 20px; }
-    .modal.active { display: flex; }
-    .modal-card { background: #ffffff; border-radius: 16px; padding: 28px; max-width: 420px; width: 100%; position: relative; }
-    .modal-close { position: absolute; top: 14px; right: 16px; background: none; border: none; font-size: 24px; cursor: pointer; color: #757575; }
-    .modal-card h3 { font-size: 20px; font-weight: 800; margin-bottom: 8px; }
-    .modal-card p { color: #3d3d3d; font-size: 14px; margin-bottom: 8px; }
-    .modal-card label { font-size: 13px; font-weight: 700; color: #757575; }
-    .modal-card input { width: 100%; padding: 12px 14px; border: 1.5px solid #d9d9d9; border-radius: 10px; font-size: 15px; margin: 6px 0 14px; }
-    .btn-full { width: 100%; justify-content: center; }
-    .modal-success { display: none; text-align: center; padding: 12px 0 4px; }
-    .success-icon { width: 56px; height: 56px; background: #fdecea; color: #e8352b; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 26px; margin: 0 auto 14px; font-weight: 900; }
-    .modal-card.done .modal-form { display: none; }
-    .modal-card.done .modal-success { display: block; }
 
 
     /* Плавное выделение карточек при наведении курсора */
@@ -178,70 +169,43 @@
 
     @media (max-width: 1000px) { .main-nav { display: none; } }
   
-    /* --- Мобильная версия: просторная шапка --- */
+    /* --- Доработки под мобильные телефоны --- */
     @media (max-width: 640px) {
       body { overflow-x: hidden; -webkit-tap-highlight-color: transparent; }
-      .container { padding: 0 14px; }
-
-      /* Шапка: два ряда — логотип+телефон, ниже меню лентой */
+      .container { padding: 0 16px; }
       header { position: static; }
-      .header-inner { flex-wrap: wrap; padding: 12px 0; gap: 10px; }
-      .logo-icon { width: 36px; height: 36px; }
-      .logo-name { font-size: 14px; }
-      .header-right { margin-left: auto; }
-      .phone-block { text-align: right; }
-      .phone-link { font-size: 15px; }
-      .phone-sub { display: none; }
-      .btn-call-circle { width: 40px; height: 40px; }
-
-      .main-nav {
-        order: 3; width: 100%;
-        flex-wrap: nowrap; justify-content: flex-start;
-        overflow-x: auto; -webkit-overflow-scrolling: touch;
-        padding-bottom: 4px; gap: 8px;
-      }
-      .main-nav::-webkit-scrollbar { display: none; }
-      .main-nav a {
-        flex-shrink: 0;
-        background: #f2f2f2; border-radius: 20px;
-        padding: 7px 14px; font-size: 13px;
-      }
-
-      /* Первый экран — свободнее */
-      .hero { padding: 30px 0 40px; }
-      h1 { font-size: 24px; line-height: 1.25; }
-      .hero-desc { font-size: 15px; margin-bottom: 20px; }
-      .hero-features { grid-template-columns: 1fr; gap: 10px; }
-      .feat-card { padding: 14px; }
+      .header-inner { padding: 10px 0; }
+      .hero { padding: 28px 0 36px; }
+      h1 { font-size: 25px; line-height: 1.2; }
+      .hero-desc { font-size: 15px; margin-bottom: 18px; }
       .hero-buttons { flex-direction: column; }
       .hero-buttons .btn-red, .hero-buttons .btn-outline,
       .cta-footer .btn-white { width: 100%; justify-content: center; text-align: center; }
-
-      /* Секции и блоки */
-      .section { padding: 46px 0; }
-      h2 { font-size: 22px; }
+      .hero-features { gap: 10px; }
+      .feat-card { padding: 12px; }
+      .section { padding: 44px 0; }
+      h2 { font-size: 23px; }
       .section-sub { font-size: 14px; }
-      .services-grid { grid-template-columns: 1fr; gap: 14px; }
+      .services-grid { gap: 14px; }
       .service-card { padding: 20px; }
       .service-card h3 { font-size: 18px; }
       .service-footer { flex-direction: column; align-items: stretch; }
       .service-footer .btn-small { width: 100%; padding: 12px; font-size: 14px; }
       .obj-pill { padding: 10px 16px; font-size: 14px; }
       .trust-box { padding: 24px 18px; }
-      .trust-box h2 { font-size: 21px; }
+      .trust-box h2 { font-size: 22px; }
       .stats-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
       .stat-item { padding: 14px; }
       .stat-num { font-size: 22px; }
       .review-card { padding: 18px; }
-      .cta-footer { padding: 40px 0; }
+      .cta-footer { padding: 36px 0; }
       .cta-phone { font-size: 20px; }
-      .modal-card { padding: 22px 18px; }
       .faq-item summary { padding: 15px 16px; font-size: 15px; }
       .faq-answer { padding: 0 16px 14px; font-size: 14px; }
       footer { padding: 18px 0; font-size: 12px; }
       img { max-width: 100%; height: auto; }
     }
-    </style>
+</style>
 </head>
 <body>
 
@@ -260,7 +224,6 @@
     <nav class="main-nav">
       <a href="#services">Услуги</a>
       <a href="#objects">Где работаю</a>
-      <a href="#gallery">Фото работ</a>
       <a href="#reviews">Отзывы</a>
       <a href="#faq">Вопросы</a>
       <a href="#contacts">Контакты</a>
@@ -299,7 +262,7 @@
       </div>
 
       <div class="hero-buttons">
-        <button class="btn-red" onclick="openModal()">Вызвать мастера за 30 минут</button>
+        <a class="btn-red" href="#contacts">Вызвать мастера за 30 минут</a>
         <a href="https://wa.me/79990000000" target="_blank" rel="noopener" class="btn-outline">Написать в WhatsApp / Telegram</a>
       </div>
     </div>
@@ -329,7 +292,7 @@
         </div>
         <div class="service-footer">
           <span class="service-tag">Трубы от 50 до 300 мм</span>
-          <button class="btn-small" onclick="openModal()">Узнать цену</button>
+          <a class="btn-small" href="#contacts">Узнать цену</a>
         </div>
       </div>
 
@@ -340,7 +303,7 @@
         </div>
         <div class="service-footer">
           <span class="service-tag">Любые изгибы и углы</span>
-          <button class="btn-small" onclick="openModal()">Узнать цену</button>
+          <a class="btn-small" href="#contacts">Узнать цену</a>
         </div>
       </div>
 
@@ -351,7 +314,7 @@
         </div>
         <div class="service-footer">
           <span class="service-tag">Видеозапись на flash-карту</span>
-          <button class="btn-small" onclick="openModal()">Узнать цену</button>
+          <a class="btn-small" href="#contacts">Узнать цену</a>
         </div>
       </div>
 
@@ -362,7 +325,7 @@
         </div>
         <div class="service-footer">
           <span class="service-tag">Без повреждения пластика и металла</span>
-          <button class="btn-small" onclick="openModal()">Узнать цену</button>
+          <a class="btn-small" href="#contacts">Узнать цену</a>
         </div>
       </div>
     </div>
@@ -396,10 +359,10 @@
     .gallery-head .gh-title { font-weight: 700; font-size: 17px; color: #222; }
     .gh-arrow { transition: transform .25s; font-size: 20px; color: #666; flex-shrink: 0; }
     .gallery-wrap.open .gh-arrow { transform: rotate(180deg); }
-    .gallery-grid { display: none; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; padding: 0 20px 20px; }
+    .gallery-grid { display: none; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 0 20px 20px; align-items: stretch; }
     .gallery-wrap.open .gallery-grid { display: grid; }
     .g-item { margin: 0; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
-    .g-item img { width: 100%; height: auto; display: block; }
+    .g-item img { width: 100%; height: 280px; object-fit: contain; background: #fff; display: block; }
     @media (max-width: 760px) { .gallery-grid { grid-template-columns: 1fr; } }
   </style>
   <div class="container">
@@ -581,8 +544,13 @@
     <h2>Засор не ждет? Звоните в любое время!</h2>
     <p>Оперативно приеду в любую точку Альметьевска со всем оборудованием. Устраню засор быстро, аккуратно и с гарантией.</p>
     <p>Позвонить мастеру:</p>
-    <a href="tel:+79990000000" class="cta-phone">+7 (999) 000-00-00</a><br>
-    <button class="btn-white" onclick="openModal()">Оставить заявку на выезд</button>
+    <a href="tel:+79990000000" class="cta-phone">+7 (999) 000-00-00</a>
+    <div class="phones-block">
+      <!-- ЗАМЕНИ НОМЕРА НИЖЕ НА РЕАЛЬНЫЕ. Меняй цифры и в ссылках tel:+79990000000 по всему файлу -->
+      <div class="phones-title">Наши номера</div>
+      <a href="tel:+79990000000" class="phone-row"><span class="phone-label">Мастер</span><span>+7 (999) 000-00-00</span></a>
+      <a href="https://wa.me/79990000000" target="_blank" rel="noopener" class="phone-row"><span class="phone-label">WhatsApp</span><span>+7 (999) 000-00-00</span></a>
+    </div>
   </div>
 </div>
 
@@ -593,46 +561,6 @@
   </div>
 </footer>
 
-<!-- Модальное окно -->
-<div class="modal" id="modal" onclick="if (event.target === this) closeModal()">
-  <div class="modal-card" id="modalCard">
-    <button class="modal-close" onclick="closeModal()" aria-label="Закрыть">×</button>
-    <div class="modal-form">
-      <h3>Вызов мастера</h3>
-      <p>Оставьте ваш номер телефона, мастер Альберт свяжется с вами в течение 2 минут для уточнения адреса.</p>
-      <form onsubmit="submitForm(event)">
-        <label for="phone">Ваш номер телефона</label>
-        <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
-        <label for="address">Адрес или район в Альметьевске</label>
-        <input type="text" id="address" name="address" placeholder="Например: ул. Ленина, д. 10">
-        <button type="submit" class="btn-red btn-full">Отправить заявку мастеру</button>
-      </form>
-    </div>
-    <div class="modal-success">
-      <div class="success-icon">✓</div>
-      <h3>Заявка принята!</h3>
-      <p>Мастер Альберт уже получил уведомление и перезвонит вам в течение 2 минут.</p>
-    </div>
-  </div>
-</div>
-
-<script>
-  function openModal() {
-    document.getElementById('modal').classList.add('active');
-    document.body.style.overflow = 'hidden';
-  }
-  function closeModal() {
-    document.getElementById('modal').classList.remove('active');
-    document.body.style.overflow = '';
-  }
-  function submitForm(e) {
-    e.preventDefault();
-    document.getElementById('modalCard').classList.add('done');
-  }
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') closeModal();
-  });
-</script>
 
 <script>
   const spyLinks = document.querySelectorAll(".main-nav a");
