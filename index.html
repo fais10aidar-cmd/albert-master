@@ -178,36 +178,62 @@
 
     @media (max-width: 1000px) { .main-nav { display: none; } }
   
-    /* --- Доработки под мобильные телефоны --- */
+    /* --- Мобильная версия: просторная шапка --- */
     @media (max-width: 640px) {
       body { overflow-x: hidden; -webkit-tap-highlight-color: transparent; }
-      .container { padding: 0 16px; }
+      .container { padding: 0 14px; }
+
+      /* Шапка: два ряда — логотип+телефон, ниже меню лентой */
       header { position: static; }
-      .header-inner { padding: 10px 0; }
-      .hero { padding: 28px 0 36px; }
-      h1 { font-size: 25px; line-height: 1.2; }
-      .hero-desc { font-size: 15px; margin-bottom: 18px; }
+      .header-inner { flex-wrap: wrap; padding: 12px 0; gap: 10px; }
+      .logo-icon { width: 36px; height: 36px; }
+      .logo-name { font-size: 14px; }
+      .header-right { margin-left: auto; }
+      .phone-block { text-align: right; }
+      .phone-link { font-size: 15px; }
+      .phone-sub { display: none; }
+      .btn-call-circle { width: 40px; height: 40px; }
+
+      .main-nav {
+        order: 3; width: 100%;
+        flex-wrap: nowrap; justify-content: flex-start;
+        overflow-x: auto; -webkit-overflow-scrolling: touch;
+        padding-bottom: 4px; gap: 8px;
+      }
+      .main-nav::-webkit-scrollbar { display: none; }
+      .main-nav a {
+        flex-shrink: 0;
+        background: #f2f2f2; border-radius: 20px;
+        padding: 7px 14px; font-size: 13px;
+      }
+
+      /* Первый экран — свободнее */
+      .hero { padding: 30px 0 40px; }
+      h1 { font-size: 24px; line-height: 1.25; }
+      .hero-desc { font-size: 15px; margin-bottom: 20px; }
+      .hero-features { grid-template-columns: 1fr; gap: 10px; }
+      .feat-card { padding: 14px; }
       .hero-buttons { flex-direction: column; }
       .hero-buttons .btn-red, .hero-buttons .btn-outline,
       .cta-footer .btn-white { width: 100%; justify-content: center; text-align: center; }
-      .hero-features { gap: 10px; }
-      .feat-card { padding: 12px; }
-      .section { padding: 44px 0; }
-      h2 { font-size: 23px; }
+
+      /* Секции и блоки */
+      .section { padding: 46px 0; }
+      h2 { font-size: 22px; }
       .section-sub { font-size: 14px; }
-      .services-grid { gap: 14px; }
+      .services-grid { grid-template-columns: 1fr; gap: 14px; }
       .service-card { padding: 20px; }
       .service-card h3 { font-size: 18px; }
       .service-footer { flex-direction: column; align-items: stretch; }
       .service-footer .btn-small { width: 100%; padding: 12px; font-size: 14px; }
       .obj-pill { padding: 10px 16px; font-size: 14px; }
       .trust-box { padding: 24px 18px; }
-      .trust-box h2 { font-size: 22px; }
+      .trust-box h2 { font-size: 21px; }
       .stats-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
       .stat-item { padding: 14px; }
       .stat-num { font-size: 22px; }
       .review-card { padding: 18px; }
-      .cta-footer { padding: 36px 0; }
+      .cta-footer { padding: 40px 0; }
       .cta-phone { font-size: 20px; }
       .modal-card { padding: 22px 18px; }
       .faq-item summary { padding: 15px 16px; font-size: 15px; }
@@ -215,57 +241,7 @@
       footer { padding: 18px 0; font-size: 12px; }
       img { max-width: 100%; height: auto; }
     }
-
-    /* --- Мобильная версия: отдельный дизайн (ПК не трогаем) --- */
-    @media (max-width: 640px) {
-      /* запас под нижнюю панель звонка */
-      body { padding-bottom: 70px; }
-
-      /* Шапка: три аккуратных ряда — логотип, меню-чипы, телефон */
-      .header-inner { flex-wrap: wrap; row-gap: 10px; padding: 12px 0; }
-      .logo-block { flex: 1 0 100%; }
-      .main-nav {
-        display: flex; order: 3; flex: 1 0 100%;
-        justify-content: flex-start; gap: 8px;
-        overflow-x: auto; padding-bottom: 2px;
-        scrollbar-width: none; -webkit-overflow-scrolling: touch;
-      }
-      .main-nav::-webkit-scrollbar { display: none; }
-      .main-nav a {
-        flex-shrink: 0; background: #f2f2f2; border: 1px solid #e8e8e8;
-        padding: 8px 14px; border-radius: 999px; font-size: 13px;
-        color: #333333; white-space: nowrap;
-      }
-      .main-nav a.active { background: #fdecea; border-color: #f5c3bd; }
-      .header-right { flex: 1 0 100%; justify-content: space-between; }
-      .phone-block { text-align: left; }
-      .phone-link { font-size: 20px; }
-      .phone-sub { display: block; }
-      .btn-call-circle { width: 50px; height: 50px; }
-
-      /* Галерея: фото на всю ширину, в естественных пропорциях */
-      .g-item img { height: auto; }
-
-      /* Нижняя панель: позвонить + мессенджер всегда под рукой */
-      .mobile-callbar {
-        position: fixed; left: 0; right: 0; bottom: 0; z-index: 90;
-        display: flex; gap: 10px;
-        padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
-        background: rgba(255,255,255,0.97);
-        border-top: 1px solid #e8e8e8;
-        box-shadow: 0 -4px 14px rgba(0,0,0,0.08);
-      }
-      .mobile-callbar a {
-        flex: 1; display: flex; align-items: center; justify-content: center;
-        gap: 8px; border-radius: 12px; font-weight: 800; font-size: 15px;
-        text-decoration: none; padding: 13px 10px; min-height: 48px;
-      }
-      .mobile-callbar .mc-call { background: #e8352b; color: #ffffff; }
-      .mobile-callbar .mc-wa { background: #ffffff; color: #111111; border: 1.5px solid #d9d9d9; }
-    }
-    /* На ПК и планшетах панель не показываем */
-    @media (min-width: 641px) { .mobile-callbar { display: none; } }
-  </style>
+    </style>
 </head>
 <body>
 
@@ -284,6 +260,7 @@
     <nav class="main-nav">
       <a href="#services">Услуги</a>
       <a href="#objects">Где работаю</a>
+      <a href="#gallery">Фото работ</a>
       <a href="#reviews">Отзывы</a>
       <a href="#faq">Вопросы</a>
       <a href="#contacts">Контакты</a>
@@ -419,10 +396,10 @@
     .gallery-head .gh-title { font-weight: 700; font-size: 17px; color: #222; }
     .gh-arrow { transition: transform .25s; font-size: 20px; color: #666; flex-shrink: 0; }
     .gallery-wrap.open .gh-arrow { transform: rotate(180deg); }
-    .gallery-grid { display: none; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 0 20px 20px; align-items: stretch; }
+    .gallery-grid { display: none; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; padding: 0 20px 20px; }
     .gallery-wrap.open .gallery-grid { display: grid; }
     .g-item { margin: 0; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
-    .g-item img { width: 100%; height: 280px; object-fit: contain; background: #fff; display: block; }
+    .g-item img { width: 100%; height: auto; display: block; }
     @media (max-width: 760px) { .gallery-grid { grid-template-columns: 1fr; } }
   </style>
   <div class="container">
@@ -615,12 +592,6 @@
     Республика Татарстан, г. Альметьевск
   </div>
 </footer>
-
-<!-- Мобильная панель звонка (видна только на телефонах) -->
-<div class="mobile-callbar">
-  <a href="tel:+79990000000" class="mc-call">Позвонить мастеру</a>
-  <a href="https://wa.me/79990000000" class="mc-wa">WhatsApp</a>
-</div>
 
 <!-- Модальное окно -->
 <div class="modal" id="modal" onclick="if (event.target === this) closeModal()">
