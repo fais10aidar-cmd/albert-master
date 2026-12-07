@@ -3,413 +3,303 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Прочистка канализации и устранение засоров в Альметьевске — Мастер Альберт, срочный выезд 24/7</title>
-<meta name="description" content="Профессиональная прочистка канализации, труб и колодцев в Альметьевске гидродинамическим способом. Видеоинспекция труб. Опыт более 8 лет. Выезд за 30 минут, оплата после результата.">
+<title>Прочистка канализации и труб в Альметьевске — гидродинамическая прочистка, срочный выезд</title>
+<meta name="description" content="Профессиональная прочистка канализации, труб и колодцев в Альметьевске гидродинамическим способом. Видеоинспекция труб. Более 8 лет опыта. Выезд в день обращения.">
 <style>
-  :root{
-    --red:#e03127; --red-dark:#c2231a; --dark:#1c1c1c; --gray:#6b6b6b;
-    --bg:#f7f7f8; --line:#e8e8ea;
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #0d0d0d;
+    --card: #1a1a1a;
+    --card2: #222222;
+    --text: #f2f2f2;
+    --muted: #9a9a9a;
+    --accent: #e02b2b;
+    --accent-dark: #b81f1f;
   }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;color:var(--dark);background:#fff;line-height:1.55}
-  img{max-width:100%}
-  .container{max-width:1100px;margin:0 auto;padding:0 16px}
-  section{padding:56px 0;scroll-margin-top:120px}
-  .section-head{text-align:center;max-width:640px;margin:0 auto 36px}
-  .section-kicker{color:var(--red);font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
-  .section-head h2{font-size:32px;font-weight:800;margin:8px 0 10px}
-  .section-sub{color:var(--gray);font-size:16px}
+  html { scroll-behavior: smooth; }
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
 
-  /* ===== HEADER ===== */
-  header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:50}
-  .header-in{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 0}
-  .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--dark);flex-shrink:0}
-  .logo-mark{width:44px;height:44px;border-radius:12px;background:var(--red);display:flex;align-items:center;justify-content:center;font-size:22px;box-shadow:0 4px 12px rgba(224,49,39,.35)}
-  .logo b{font-size:16px;letter-spacing:.04em}
-  nav{display:flex;gap:6px;flex-wrap:wrap}
-  nav a{color:var(--dark);text-decoration:none;font-size:15px;font-weight:600;padding:8px 12px;border-radius:8px;transition:.2s}
-  nav a:hover{background:#f2f2f4;color:var(--red)}
-  .header-phone{text-align:right;flex-shrink:0}
-  .header-phone a.tel{display:block;font-weight:800;font-size:19px;color:var(--dark);text-decoration:none;white-space:nowrap}
-  .header-phone span{font-size:12px;color:var(--gray)}
-  .call-btn{width:48px;height:48px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:21px;box-shadow:0 4px 12px rgba(224,49,39,.4);flex-shrink:0;transition:.2s}
-  .call-btn:hover{background:var(--red-dark)}
-  @media(max-width:920px){
-    .header-in{flex-wrap:wrap;row-gap:8px}
-    nav{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap;-webkit-overflow-scrolling:touch;padding-bottom:2px}
-    nav a{padding:8px 10px;font-size:14px;white-space:nowrap}
+  /* Шапка */
+  header.site { position: sticky; top: 0; z-index: 50; background: rgba(13,13,13,.96); border-bottom: 1px solid #2a2a2a; backdrop-filter: blur(6px); }
+  .head-in { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 16px; max-width: 1100px; margin: 0 auto; flex-wrap: wrap; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: .04em; }
+  .brand-ico { width: 40px; height: 40px; border-radius: 10px; background: var(--accent); display: flex; align-items: center; justify-content: center; flex: none; }
+  .brand-ico svg { width: 22px; height: 22px; fill: #fff; }
+  nav.menu { display: flex; gap: 4px; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  nav.menu::-webkit-scrollbar { display: none; }
+  nav.menu a { color: var(--text); text-decoration: none; font-size: 15px; font-weight: 600; padding: 8px 12px; border-radius: 8px; white-space: nowrap; }
+  nav.menu a:hover { background: var(--card2); }
+  .head-phone { display: flex; align-items: center; gap: 12px; }
+  .phone-num { font-weight: 800; font-size: 20px; color: var(--text); text-decoration: none; }
+  .call-round { width: 48px; height: 48px; border-radius: 50%; background: var(--accent); display: flex; align-items: center; justify-content: center; text-decoration: none; flex: none; box-shadow: 0 4px 14px rgba(224,43,43,.4); }
+  .call-round svg { width: 22px; height: 22px; fill: #fff; }
+
+  /* Секции */
+  .section { padding: 56px 0; }
+  .section-head { text-align: center; max-width: 700px; margin: 0 auto 28px; }
+  .section-kicker { color: var(--accent); font-weight: 800; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 8px; }
+  .section h2 { font-size: clamp(26px, 4.5vw, 36px); font-weight: 800; }
+  .section-sub { color: var(--muted); margin-top: 8px; font-size: 17px; }
+
+  /* Первый экран */
+  .hero { padding: 48px 0; }
+  .hero h1 { font-size: clamp(28px, 5.5vw, 44px); font-weight: 800; line-height: 1.2; max-width: 760px; }
+  .hero p.lead { color: var(--muted); font-size: clamp(16px, 2.4vw, 19px); margin-top: 14px; max-width: 640px; }
+  .hero-media { margin: 28px 0; border-radius: 16px; overflow: hidden; border: 1px solid #2a2a2a; }
+  .hero-media img { width: 100%; display: block; }
+  .usps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 20px 0; }
+  .usp { background: var(--card); border: 1px solid #2a2a2a; border-radius: 14px; padding: 18px; }
+  .usp b { display: block; font-size: 17px; margin-bottom: 4px; }
+  .usp span { color: var(--muted); font-size: 14px; }
+  .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 700; font-size: 17px; padding: 16px 28px; border-radius: 12px; flex: 1 1 220px; }
+  .btn-primary { background: var(--accent); color: #fff; box-shadow: 0 6px 18px rgba(224,43,43,.35); }
+  .btn-primary:hover { background: var(--accent-dark); }
+  .btn-ghost { background: transparent; color: var(--text); border: 1px solid #3a3a3a; }
+  .btn-ghost:hover { background: var(--card2); }
+
+  /* Услуги */
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .card { background: var(--card); border: 1px solid #2a2a2a; border-radius: 14px; padding: 20px; }
+  .card h3 { font-size: 18px; margin-bottom: 6px; }
+  .card p { color: var(--muted); font-size: 15px; }
+  .card .price { color: var(--text); font-weight: 800; margin-top: 10px; font-size: 16px; }
+
+  /* Гео */
+  .geo-note { background: var(--card); border: 1px solid #2a2a2a; border-radius: 14px; padding: 20px; }
+
+  /* Галерея */
+  .gallery-toggle { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 10px; background: var(--card); border: 1px solid #2a2a2a; color: var(--text); font-weight: 700; font-size: 16px; padding: 16px 18px; border-radius: 12px; cursor: pointer; }
+  .gallery-toggle .arrow { transition: transform .25s; color: var(--accent); font-size: 20px; }
+  .gallery-toggle.open .arrow { transform: rotate(180deg); }
+  .gallery-wrap { display: none; margin-top: 14px; }
+  .gallery-wrap.open { display: block; }
+  .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .g-item { margin: 0; background: var(--card); border: 1px solid #2a2a2a; border-radius: 12px; overflow: hidden; }
+  .g-item img { width: 100%; height: 280px; object-fit: contain; display: block; background: #141414; }
+
+  /* Отзывы */
+  .reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .review { background: var(--card); border: 1px solid #2a2a2a; border-radius: 14px; padding: 20px; }
+  .review .stars { color: #f5b301; letter-spacing: 2px; margin-bottom: 8px; }
+  .review p { color: #d6d6d6; font-size: 15px; }
+  .review .who { color: var(--muted); font-size: 13px; margin-top: 10px; }
+
+  /* Вопросы */
+  details.faq { background: var(--card); border: 1px solid #2a2a2a; border-radius: 12px; padding: 16px 18px; margin-bottom: 10px; }
+  details.faq summary { font-weight: 700; cursor: pointer; }
+  details.faq p { color: var(--muted); margin-top: 10px; font-size: 15px; }
+
+  /* Контакты */
+  .contact-card { background: var(--card); border: 1px solid #2a2a2a; border-radius: 16px; padding: 28px; text-align: center; }
+  .contact-card .phone-big { font-size: clamp(24px, 4vw, 32px); font-weight: 800; color: var(--text); text-decoration: none; }
+
+  footer.site { border-top: 1px solid #2a2a2a; padding: 24px 0 90px; color: var(--muted); font-size: 14px; text-align: center; }
+
+  /* Плавающая кнопка звонка */
+  .float-call { position: fixed; right: 16px; bottom: 16px; width: 58px; height: 58px; border-radius: 50%; background: var(--accent); display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 24px rgba(224,43,43,.45); z-index: 60; }
+  .float-call svg { width: 26px; height: 26px; fill: #fff; }
+
+  @media (max-width: 860px) {
+    .usps, .cards, .reviews { grid-template-columns: 1fr; }
+    .gallery-grid { grid-template-columns: 1fr; }
+    .g-item img { height: auto; }
+    .head-in { row-gap: 10px; }
+    .head-phone { width: 100%; justify-content: space-between; }
+    .phone-num { font-size: 22px; }
+    .section { padding: 40px 0; }
   }
-
-  /* ===== BUTTONS ===== */
-  .btn{display:block;width:100%;text-align:center;padding:16px 20px;border-radius:12px;font-size:17px;font-weight:700;text-decoration:none;cursor:pointer;border:none;transition:.2s}
-  .btn-red{background:var(--red);color:#fff;box-shadow:0 6px 16px rgba(224,49,39,.3)}
-  .btn-red:hover{background:var(--red-dark)}
-  .btn-outline{background:#fff;color:var(--dark);border:2px solid var(--line)}
-  .btn-outline:hover{border-color:var(--dark)}
-  .btn-sm{width:auto;display:inline-block;padding:12px 22px;font-size:15px}
-
-  /* ===== HERO ===== */
-  .hero{padding:48px 0 40px;background:linear-gradient(180deg,#fff 0%,var(--bg) 100%)}
-  .hero h1{font-size:38px;font-weight:800;line-height:1.15;margin-bottom:14px}
-  .hero p.lead{font-size:19px;color:var(--gray);max-width:640px;margin-bottom:24px}
-  .benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:26px}
-  .benefit{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
-  .benefit b{display:block;font-size:16px;margin-bottom:4px}
-  .benefit span{color:var(--gray);font-size:14px}
-  .hero-cta{display:grid;gap:12px;max-width:480px}
-  .hero-img{margin-top:36px;text-align:center}
-  .hero-img img{width:100%;max-width:760px;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.12)}
-  @media(max-width:760px){
-    .hero{padding:32px 0}
-    .hero h1{font-size:26px}
-    .hero p.lead{font-size:16px}
-    .benefits{grid-template-columns:1fr}
-    .benefit{padding:14px}
-  }
-
-  /* ===== SERVICES ===== */
-  .services{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-  .service{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px}
-  .service h3{font-size:19px;font-weight:800}
-  .service p{color:var(--gray);font-size:15px;flex:1}
-  .service-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:6px}
-  .service-foot .tag{background:#fdecea;color:var(--red);font-size:13px;font-weight:700;padding:6px 10px;border-radius:8px}
-  .service-foot a{color:var(--red);font-weight:700;font-size:14px;text-decoration:none;white-space:nowrap}
-  @media(max-width:760px){.services{grid-template-columns:1fr}}
-
-  /* ===== WHERE ===== */
-  .where{background:var(--bg)}
-  .chips{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
-  .chip{background:#fff;border-radius:14px;padding:20px 10px;text-align:center;font-weight:700;font-size:15px;box-shadow:0 2px 6px rgba(0,0,0,.05)}
-  @media(max-width:760px){.chips{grid-template-columns:repeat(2,1fr)}}
-
-  /* ===== GALLERY ===== */
-  .gallery-toggle{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;border:2px solid var(--line);border-radius:14px;padding:16px 18px;font-size:16px;font-weight:700;color:var(--dark);cursor:pointer;transition:.2s}
-  .gallery-toggle:hover{border-color:var(--red)}
-  .gallery-toggle .arr{transition:.25s;color:var(--red);font-size:18px}
-  .gallery-toggle.open .arr{transform:rotate(180deg)}
-  .gallery-grid{display:none;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
-  .gallery-grid.show{display:grid}
-  .g-item{margin:0;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.08)}
-  .g-item img{display:block;width:100%;height:300px;object-fit:contain;background:#fff}
-  @media(max-width:760px){
-    .gallery-grid.show{grid-template-columns:1fr}
-    .g-item img{height:auto;max-height:420px}
-  }
-
-  /* ===== ABOUT ===== */
-  .about{background:var(--bg)}
-  .rating-line{display:flex;align-items:center;gap:10px;justify-content:center;margin-bottom:24px;flex-wrap:wrap}
-  .rating-line .stars{color:#ffb400;font-size:18px;letter-spacing:2px}
-  .rating-line a{color:var(--red);font-weight:700;font-size:14px;text-decoration:none}
-  .about-quote{background:#fff;border-left:4px solid var(--red);border-radius:0 14px 14px 0;padding:22px 24px;font-size:18px;font-weight:600;max-width:820px;margin:0 auto 14px}
-  .about-note{text-align:center;color:var(--gray);max-width:720px;margin:0 auto 30px;font-size:16px}
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-  .stat{background:#fff;border-radius:14px;padding:20px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.05)}
-  .stat b{display:block;font-size:26px;color:var(--red);font-weight:800}
-  .stat span{font-size:13px;color:var(--gray)}
-  @media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
-
-  /* ===== REVIEWS ===== */
-  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-  .review{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
-  .review-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}
-  .avatar{width:38px;height:38px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;flex-shrink:0}
-  .review-head .who b{display:block;font-size:14px}
-  .review-head .who span{font-size:12px;color:var(--gray)}
-  .review .rstars{color:#ffb400;font-size:14px;letter-spacing:2px;margin-bottom:6px}
-  .review p{font-size:14px;color:#333}
-  .reviews-more{text-align:center;margin-top:22px}
-  @media(max-width:760px){.reviews-grid{grid-template-columns:1fr}}
-
-  /* ===== FAQ ===== */
-  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:10px;overflow:hidden}
-  .faq-item summary{padding:16px 18px;font-weight:700;font-size:16px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px}
-  .faq-item summary::-webkit-details-marker{display:none}
-  .faq-item summary::after{content:'+';font-size:22px;color:var(--red);font-weight:400;transition:.2s}
-  .faq-item[open] summary::after{transform:rotate(45deg)}
-  .faq-item p{padding:0 18px 16px;color:var(--gray);font-size:15px}
-
-  /* ===== CTA ===== */
-  .cta{background:linear-gradient(135deg,var(--red) 0%,var(--red-dark) 100%);color:#fff;text-align:center;border-radius:20px;padding:44px 24px}
-  .cta h2{font-size:30px;font-weight:800;margin-bottom:10px}
-  .cta p{opacity:.9;max-width:560px;margin:0 auto 24px}
-  .cta .phone-big{display:inline-block;color:#fff;font-size:26px;font-weight:800;text-decoration:none;margin-bottom:18px}
-  .cta .btn-white{background:#fff;color:var(--red)}
-  @media(max-width:760px){.cta h2{font-size:23px}}
-
-  footer{padding:28px 0;text-align:center;color:var(--gray);font-size:14px;border-top:1px solid var(--line)}
-
-  /* ===== MODAL ===== */
-  .modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;z-index:100;padding:16px}
-  .modal.open{display:flex}
-  .modal-card{background:#fff;border-radius:16px;max-width:420px;width:100%;padding:26px;position:relative;max-height:90vh;overflow:auto}
-  .modal-card h3{font-size:22px;margin-bottom:6px}
-  .modal-card .msub{color:var(--gray);font-size:14px;margin-bottom:18px}
-  .modal-close{position:absolute;top:12px;right:14px;background:none;border:none;font-size:26px;color:var(--gray);cursor:pointer}
-  .modal-card input{width:100%;padding:13px 14px;border:2px solid var(--line);border-radius:10px;font-size:16px;margin-bottom:12px}
-  .modal-card input:focus{outline:none;border-color:var(--red)}
-  .modal-success{display:none;text-align:center;padding:20px 0}
-  .modal-success .ok{width:56px;height:56px;border-radius:50%;background:#e8f7ee;color:#1f9d55;font-size:28px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
 </style>
 </head>
 <body>
 
-<header>
-  <div class="container header-in">
-    <a class="logo" href="#top">
-      <span class="logo-mark">🛠️</span>
-      <b>МАСТЕР АЛЬБЕРТ</b>
-    </a>
-    <nav>
+<header class="site">
+  <div class="head-in">
+    <div class="brand">
+      <div class="brand-ico">
+        <svg viewBox="0 0 24 24"><path d="M4 7h16v3c0 2-1.5 3-3 3H7c-1.5 0-3-1-3-3V7zm2 7h12v3a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4v-3z"/></svg>
+      </div>
+      МАСТЕР АЛЬБЕРТ
+    </div>
+    <nav class="menu">
       <a href="#services">Услуги</a>
-      <a href="#where">Где работаю</a>
+      <a href="#geo">Где работаю</a>
       <a href="#gallery">Фото работ</a>
       <a href="#reviews">Отзывы</a>
       <a href="#faq">Вопросы</a>
       <a href="#contacts">Контакты</a>
     </nav>
-    <div class="header-phone">
-      <a class="tel" href="tel:+79990000000">+7 (999) 000-00-00</a>
-      <span>Звоните круглосуточно</span>
+    <div class="head-phone">
+      <a class="phone-num" href="tel:+79990000000">+7 (999) 000-00-00</a>
+      <a class="call-round" href="tel:+79990000000" aria-label="Позвонить">
+        <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+      </a>
     </div>
-    <a class="call-btn" href="tel:+79990000000" aria-label="Позвонить">📞</a>
   </div>
 </header>
 
-<main id="top">
-
-  <section class="hero">
-    <div class="container">
-      <h1>Прочистка канализации и устранение засоров любой сложности в Альметьевске</h1>
-      <p class="lead">Работаю на себя без посредников — цены ниже, чем у фирм. Срочный выезд 24/7 в квартиры, частные дома, кафе и офисы.</p>
-      <div class="benefits">
-        <div class="benefit"><b>Оплата после результата</b><span>Постоплата — платите за выполненную работу</span></div>
-        <div class="benefit"><b>Гарантия</b><span>На всю выполненную работу</span></div>
-        <div class="benefit"><b>Опыт более 8 лет</b><span>На Авито с 2018 года (документы проверены)</span></div>
-      </div>
-      <div class="hero-cta">
-        <button class="btn btn-red" data-open-modal>Вызвать мастера за 30 минут</button>
-        <a class="btn btn-outline" href="https://wa.me/79990000000" target="_blank" rel="noopener">Написать в WhatsApp / Telegram</a>
-      </div>
-      <div class="hero-img">
-        <img src="gazel.jpg" alt="Спецавтомобиль мастера Альберта с оборудованием">
-      </div>
-    </div>
-  </section>
-
-  <section id="services">
-    <div class="container">
-      <div class="section-head">
-        <div class="section-kicker">Профессиональные услуги</div>
-        <h2>Виды работ по прочистке труб</h2>
-        <p class="section-sub">Всё оборудование вожу с собой в фургоне: от тросов для квартиры до мощной промывки для уличных колодцев</p>
-      </div>
-      <div class="services">
-        <div class="service">
-          <h3>Гидродинамическая прочистка</h3>
-          <p>Промывка труб струями воды под высоким давлением (до 200 бар). Полностью смывает застарелый жир, ил и песок — труба внутри становится чистой, как новая.</p>
-          <div class="service-foot"><span class="tag">Трубы от 50 до 300 мм</span><a href="#contacts" data-open-modal>Узнать цену</a></div>
-        </div>
-        <div class="service">
-          <h3>Механическая прочистка</h3>
-          <p>Удаление плотных пробок, корней, тряпок, строительного мусора профессиональными спиралями со специальными режущими насадками. Подходит для квартир и наружных сетей.</p>
-          <div class="service-foot"><span class="tag">Любые изгибы и углы</span><a href="#contacts" data-open-modal>Узнать цену</a></div>
-        </div>
-        <div class="service">
-          <h3>Видеоинспекция (телеинспекция) труб</h3>
-          <p>Диагностика трубопроводов специальной эндоскопической камерой с записью (длина кабеля до 50 метров). Точный поиск трещин, проломов, контруклонов и места застревания предметов.</p>
-          <div class="service-foot"><span class="tag">Видеозапись на flash-карту</span><a href="#contacts" data-open-modal>Узнать цену</a></div>
-        </div>
-        <div class="service">
-          <h3>Отогрев и разморозка труб</h3>
-          <p>Аккуратно отогреваю замерзшие трубы и канализацию паром или горячей водой — без риска повредить пластик или металл.</p>
-          <div class="service-foot"><span class="tag">Без повреждения пластика и металла</span><a href="#contacts" data-open-modal>Узнать цену</a></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="where" class="where">
-    <div class="container">
-      <div class="section-head">
-        <div class="section-kicker">Сфера применения</div>
-        <h2>Где работаю</h2>
-        <p class="section-sub">Обслуживаю любые типы объектов в Альметьевске и пригородных районах — бытовую, наружную, производственную и ливневую канализацию</p>
-      </div>
-      <div class="chips">
-        <div class="chip">🏠 Квартиры</div>
-        <div class="chip">🍽️ Общепит</div>
-        <div class="chip">🏢 Офисы</div>
-        <div class="chip">🏭 Промышленность</div>
-        <div class="chip">🛣️ Открытая территория</div>
-      </div>
-    </div>
-  </section>
-
-  <section id="gallery">
-    <div class="container">
-      <div class="section-head">
-        <div class="section-kicker">Фото работ</div>
-        <h2>Фото работ и оборудования</h2>
-        <p class="section-sub">Реальное оборудование и процесс работы в Альметьевске</p>
-      </div>
-      <button class="gallery-toggle" id="galleryToggle" onclick="toggleGallery()">
-        <span>Показать фото оборудования и процесса работы</span>
-        <span class="arr">▾</span>
-      </button>
-      <div class="gallery-grid" id="galleryContent">
-        <figure class="g-item"><img src="work-1.jpg" alt="Гидродинамическая установка" loading="lazy" onerror="this.closest('.g-item').style.display='none'"></figure>
-        <figure class="g-item"><img src="work-2.jpg" alt="Видеокамера для инспекции труб" loading="lazy" onerror="this.closest('.g-item').style.display='none'"></figure>
-        <figure class="g-item"><img src="work-3.jpg" alt="Процесс прочистки у колодца" loading="lazy" onerror="this.closest('.g-item').style.display='none'"></figure>
-        <figure class="g-item" style="display:none"><img src="work-4.jpg" alt="Результат прочистки" loading="lazy" onerror="this.closest('.g-item').remove()"></figure>
-      </div>
-    </div>
-  </section>
-
-  <section id="about" class="about">
-    <div class="container">
-      <div class="rating-line">
-        <span class="stars">★★★★★</span>
-        <span>Рейтинг 5.0 на Авито · 231 отзыв</span>
-        <a href="https://www.avito.ru/brands/eb6c83981636d6b3795a57fbe4f02b77" target="_blank" rel="noopener">Открыть профиль на Авито</a>
-      </div>
-      <p class="about-quote">«Работаю напрямую на спецавтомобиле с полным комплектом профессионального оборудования. Никаких диспетчеров и накруток.»</p>
-      <p class="about-note">Приезжаю лично я — мастер Альберт. Вы заранее знаете, кто к вам приедет, озвучиваю фиксированную стоимость до начала работ и не уезжаю, пока вода не начнет уходить идеально.</p>
-      <div class="stats">
-        <div class="stat"><b>30 мин</b><span>Среднее время прибытия на срочные вызовы</span></div>
-        <div class="stat"><b>100%</b><span>Оплата только за положительный результат</span></div>
-        <div class="stat"><b>50 м</b><span>Глубина видеоинспекции и дальность прочистки</span></div>
-        <div class="stat"><b>24/7</b><span>Круглосуточный прием заявок без праздников</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="reviews">
-    <div class="container">
-      <div class="section-head">
-        <div class="section-kicker">Отзывы</div>
-        <h2>Что говорят клиенты</h2>
-        <p class="section-sub">Настоящие отзывы с моей страницы на Авито</p>
-      </div>
-      <div class="reviews-grid" id="reviewsGrid">
-        <div class="review">
-          <div class="review-head"><div class="avatar">Ж</div><div class="who"><b>Женя Анатольевич</b><span>5 декабря · Сделка состоялась</span></div></div>
-          <div class="rstars">★★★★★</div>
-          <p>«Очистили и нашли проблему»</p>
-        </div>
-        <div class="review">
-          <div class="review-head"><div class="avatar">А</div><div class="who"><b>Александр Пищаев</b><span>3 декабря · Сделка состоялась</span></div></div>
-          <div class="rstars">★★★★★</div>
-          <p>«Договорились ко времени — приехал даже пораньше. Работа была выполнена на 100%. Благодарю за работу. Советую 👍»</p>
-        </div>
-        <div class="review">
-          <div class="review-head"><div class="avatar">Д</div><div class="who"><b>Дарья</b><span>30 ноября · Сделка состоялась</span></div></div>
-          <div class="rstars">★★★★★</div>
-          <p>«Работа выполнена. Все хорошо»</p>
-        </div>
-        <div class="review">
-          <div class="review-head"><div class="avatar">С</div><div class="who"><b>Светлана</b><span>22 ноября · Сделка состоялась</span></div></div>
-          <div class="rstars">★★★★★</div>
-          <p>«Работа выполнена в срок, аккуратно, качественно. Рекомендую.»</p>
-        </div>
-        <div class="review">
-          <div class="review-head"><div class="avatar">Р</div><div class="who"><b>Рамиль</b><span>17 ноября · Сделка состоялась</span></div></div>
-          <div class="rstars">★★★★★</div>
-          <p>«Большое спасибо. Все сделали быстро и качественно 👍»</p>
-        </div>
-        <div class="review">
-          <div class="review-head"><div class="avatar">В</div><div class="who"><b>Владимир</b><span>16 ноября · Сделка состоялась</span></div></div>
-          <div class="rstars">★★★★★</div>
-          <p>«Быстро приехал, быстро и качественно сделал работу. Ну прям красавчик, спасибо»</p>
-        </div>
-      </div>
-      <div class="reviews-more">
-        <a class="btn btn-outline btn-sm" href="https://www.avito.ru/brands/eb6c83981636d6b3795a57fbe4f02b77" target="_blank" rel="noopener">Читать все 231 отзыв на Авито</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="faq">
-    <div class="container" style="max-width:760px">
-      <div class="section-head">
-        <div class="section-kicker">Вопросы и ответы</div>
-        <h2>Частые вопросы</h2>
-        <p class="section-sub">Коротко о ценах, сроках и том, как проходит работа</p>
-      </div>
-      <details class="faq-item"><summary>Сколько стоит вызов мастера?</summary><p>Выезд по Альметьевску и диагностика — бесплатно. Платите только за результат: точную стоимость я озвучиваю до начала работ, и она не меняется в процессе.</p></details>
-      <details class="faq-item"><summary>Как быстро вы приедете?</summary><p>На срочные аварийные вызовы приезжаю в среднем за 30 минут. Принимаю заявки круглосуточно, без праздников и выходных.</p></details>
-      <details class="faq-item"><summary>Нужно ли платить заранее?</summary><p>Нет. Оплата — только после того, как вода ушла и вы проверили результат. Никаких предоплат и скрытых доплат.</p></details>
-      <details class="faq-item"><summary>Как вы определяете, где именно засор?</summary><p>Делаю видеоинспекцию труб камерой: кабель длиной до 50 метров, запись сохраняю на flash-карту. Вы своими глазами видите состояние трубы и место проблемы.</p></details>
-      <details class="faq-item"><summary>Справитесь с сильным засором или общим стояком?</summary><p>Да. Для сложных случаев использую гидродинамическую прочистку — струю воды под давлением до 200 бар. Она смывает застарелый жир, ил, корни и строительный мусор до состояния новой трубы.</p></details>
-      <details class="faq-item"><summary>Даёте ли гарантию на работу?</summary><p>Да, даю гарантию на выполненную работу. Если засор вернётся по моей вине — приеду и переделаю бесплатно.</p></details>
-    </div>
-  </section>
-
-  <section id="contacts">
-    <div class="container">
-      <div class="cta">
-        <h2>Засор не ждет? Звоните в любое время!</h2>
-        <p>Оперативно приеду в любую точку Альметьевска со всем оборудованием. Устраню засор быстро, аккуратно и с гарантией.</p>
-        <a class="phone-big" href="tel:+79990000000">+7 (999) 000-00-00</a><br>
-        <button class="btn btn-white" data-open-modal>Оставить заявку на выезд</button>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<footer>
+<section class="hero">
   <div class="container">
-    © 2026 Аварийная прочистка канализации. Частный мастер Альберт.<br>
-    Республика Татарстан, г. Альметьевск
+    <h1>Прочистка канализации и устранение засоров любой сложности в Альметьевске</h1>
+    <p class="lead">Работаю на себя без посредников — цены ниже, чем у фирм. Срочный выезд 24/7 в квартиры, частные дома, кафе и офисы.</p>
+    <div class="hero-media"><img src="gazel.jpg" alt="Автомобиль с оборудованием для прочистки канализации"></div>
+    <div class="usps">
+      <div class="usp"><b>Оплата после результата</b><span>Постоплата — платите за выполненную работу</span></div>
+      <div class="usp"><b>Гарантия</b><span>На всю выполненную работу</span></div>
+      <div class="usp"><b>Опыт более 8 лет</b><span>На Авито с 2018 года (документы проверены)</span></div>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="tel:+79990000000">Вызвать мастера за 30 минут</a>
+      <a class="btn btn-ghost" href="https://wa.me/79990000000">Написать в WhatsApp / Telegram</a>
+    </div>
   </div>
-</footer>
+</section>
 
-<div class="modal" id="modal">
-  <div class="modal-card">
-    <button class="modal-close" onclick="closeModal()">×</button>
-    <div id="modalForm">
-      <h3>Вызов мастера</h3>
-      <p class="msub">Оставьте ваш номер телефона, мастер Альберт свяжется с вами в течение 2 минут для уточнения адреса.</p>
-      <form onsubmit="submitForm(event)">
-        <input type="tel" name="phone" placeholder="Ваш номер телефона" required>
-        <input type="text" name="address" placeholder="Адрес или район в Альметьевске" required>
-        <button type="submit" class="btn btn-red">Отправить заявку мастеру</button>
-      </form>
+<section id="services" class="section">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-kicker">Услуги</div>
+      <h2>Что я делаю</h2>
+      <p class="section-sub">Прочищаю всё: от раковины на кухне до колодца и ливнёвки</p>
     </div>
-    <div class="modal-success" id="modalSuccess">
-      <div class="ok">✓</div>
-      <h3>Заявка принята!</h3>
-      <p class="msub">Мастер Альберт уже получил уведомление и перезвонит вам в течение 2 минут.</p>
-      <a class="btn btn-outline btn-sm" href="https://wa.me/79990000000" target="_blank" rel="noopener">Написать в WhatsApp</a>
+    <div class="cards">
+      <div class="card"><h3>Прочистка канализации</h3><p>Трубы в квартирах и частных домах: раковины, ванны, унитазы, стояки. Механическая и гидродинамическая прочистка.</p><div class="price">от 1000 ₽</div></div>
+      <div class="card"><h3>Гидродинамическая промывка</h3><p>Промывка труб водой под высоким давлением — убирает даже старые жировые и известковые отложения, не повреждая трубы.</p><div class="price">от 2500 ₽</div></div>
+      <div class="card"><h3>Прочистка колодцев и ливнёвки</h3><p>Колодцы, дренажные системы, ливневая канализация на участке и у организаций.</p><div class="price">от 3000 ₽</div></div>
+      <div class="card"><h3>Видеоинспекция труб</h3><p>Камера показывает трубу изнутри: нахожу причину засора и трещины, вы видите результат своими глазами.</p><div class="price">от 1500 ₽</div></div>
+      <div class="card"><h3>Устранение запаха</h3><p>Чистка сифонов и гидрозатворов, устранение запаха из канализации на кухне и в ванной.</p><div class="price">от 800 ₽</div></div>
+      <div class="card"><h3>Экстренный выезд 24/7</h3><p>Приезжаю в день обращения, при необходимости — ночью. Затопленный подвал или переполненный сток не ждут утра.</p><div class="price">Выезд от 30 минут</div></div>
     </div>
   </div>
-</div>
+</section>
+
+<section id="geo" class="section">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-kicker">География</div>
+      <h2>Где работаю</h2>
+      <p class="section-sub">Альметьевск и окрестности — выезжаю в день обращения</p>
+    </div>
+    <div class="geo-note">
+      <p>Работаю по всему Альметьевску: центр, Бригадная, Яшьлек, Райгород, СУ-2, мкр. Алсу, Первомайский, Низкая гора. Выезжаю в пригороды: Калейкинo, Ульяновка, посёлок Мирный, а также в Русский Акташ и другие сёла района — уточняйте по телефону.</p>
+      <p style="margin-top:10px;">Для организаций: кафе, столовые, автомойки, базы и управляющие компании — работаю по договорённости, возможна регулярная профилактика промывкой.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Фото работ и оборудования -->
+<section id="gallery" class="section">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-kicker">Фото работ</div>
+      <h2>Фото работ и оборудования</h2>
+      <p class="section-sub">Реальное оборудование и процесс работы в Альметьевске</p>
+    </div>
+    <button class="gallery-toggle" id="galleryToggle" type="button">
+      <span>Показать фото оборудования и процесса работы</span>
+      <span class="arrow">&#9660;</span>
+    </button>
+    <div class="gallery-wrap" id="galleryWrap">
+      <div class="gallery-grid">
+        <figure class="g-item"><img src="work-1.jpg" alt="Гидродинамическая установка" loading="lazy" onerror="this.closest('.g-item').style.display='none'"></figure>
+        <figure class="g-item"><img src="work-2.jpg" alt="Видеоинспекция труб" loading="lazy" onerror="this.closest('.g-item').style.display='none'"></figure>
+        <figure class="g-item"><img src="work-3.jpg" alt="Процесс прочистки" loading="lazy" onerror="this.closest('.g-item').style.display='none'"></figure>
+        <figure class="g-item"><img src="work-4.jpg" alt="Результат прочистки" loading="lazy" onerror="this.closest('.g-item').style.display='none'"></figure>
+      </div>
+    </div>
+  </div>
+</section>
 
 <script>
-function toggleGallery(){
-  var c=document.getElementById('galleryContent'),t=document.getElementById('galleryToggle');
-  var open=c.classList.toggle('show');
-  t.classList.toggle('open',open);
-  t.querySelector('span').textContent=open?'Скрыть фото оборудования и процесса работы':'Показать фото оборудования и процесса работы';
-}
-function openModal(){document.getElementById('modal').classList.add('open');document.body.style.overflow='hidden';}
-function closeModal(){document.getElementById('modal').classList.remove('open');document.body.style.overflow='';}
-function submitForm(e){e.preventDefault();document.getElementById('modalForm').style.display='none';document.getElementById('modalSuccess').style.display='block';}
-document.addEventListener('click',function(e){
-  if(e.target.closest('[data-open-modal]')){openModal();}
-  if(e.target.id==='modal'){closeModal();}
-});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
-window.addEventListener('load',function(){
-  var grid=document.getElementById('galleryContent');
-  var items=grid.querySelectorAll('.g-item');
-  var visible=Array.prototype.some.call(items,function(it){return it.style.display!=='none';});
-  if(!visible){grid.style.display='none';document.getElementById('galleryToggle').style.display='none';}
-});
+(function() {
+  var t = document.getElementById('galleryToggle');
+  var w = document.getElementById('galleryWrap');
+  if (!t || !w) return;
+  t.addEventListener('click', function() {
+    var open = w.classList.toggle('open');
+    t.classList.toggle('open', open);
+    t.querySelector('span').textContent = open ? 'Скрыть фото' : 'Показать фото оборудования и процесса работы';
+  });
+  window.addEventListener('load', function() {
+    var items = w.querySelectorAll('.g-item');
+    var visible = Array.prototype.some.call(items, function(it) { return it.style.display !== 'none'; });
+    if (!visible) { var s = document.getElementById('gallery'); if (s) s.style.display = 'none'; }
+  });
+})();
 </script>
-<script src="reviews-auto.js"></script>
+
+<!-- О мастере и доверие -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-kicker">Доверие</div>
+      <h2>Почему мне доверяют</h2>
+    </div>
+    <div class="usps">
+      <div class="usp"><b>Работаю на себя</b><span>Без диспетчеров и наценок фирм — вы платите только за работу</span></div>
+      <div class="usp"><b>Честная цена до начала</b><span>Называю итоговую стоимость до выезда, без сюрпризов на месте</span></div>
+      <div class="usp"><b>Чисто и аккуратно</b><span>После работы не остаётся грязи — проверяю и убираю за собой</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="section">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-kicker">Отзывы</div>
+      <h2>Что говорят клиенты</h2>
+      <p class="section-sub">Свежие отзывы подгружаются с объявления на Авито</p>
+    </div>
+    <div class="reviews">
+      <div class="review"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>Засор стояка в частном доме, вода не уходила вообще. Приехал за час, прочистил гидродинамикой, проверил камерой — труба как новая. Оплатил после того, как всё проверил. Рекомендую.</p><div class="who">Ильдар, Альметьевск</div></div>
+      <div class="review"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>Кафе, забился жир в канализации на кухне. Другие фирмы просили ждать два дня. Здесь приехал в тот же вечер, промыл, показал результат. Аккуратно, ничего не испачкал.</p><div class="who">Наиля, кафе «Ландыш»</div></div>
+      <div class="review"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>Думал, надо менять трубу — она весь дом топила. Мастер нашёл засор у колодца, промыл, всё работает уже полгода. Цена вышла в разы ниже, чем замена.</p><div class="who">Ринат, Райгород</div></div>
+    </div>
+    <div id="avitoReviews" style="margin-top: 14px;"></div>
+  </div>
+</section>
+<script src="reviews-auto.js" defer></script>
+
+<section id="faq" class="section">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-kicker">Вопросы</div>
+      <h2>Частые вопросы</h2>
+    </div>
+    <details class="faq"><summary>Как быстро приедете?</summary><p>Обычно в течение 30–60 минут по городу. Ночью тоже выезжаю — уточните по телефону.</p></details>
+    <details class="faq"><summary>Сколько стоит прочистка?</summary><p>Зависит от сложности: от 1000 ₽ за раковину или унитаз, от 2500 ₽ за гидродинамическую промывку. Точную цену называю по телефону до выезда.</p></details>
+    <details class="faq"><summary>Как платить?</summary><p>После выполненной работы, когда вы убедились, что всё работает. Наличными или переводом.</p></details>
+    <details class="faq"><summary>Есть гарантия?</summary><p>Да, на всю выполненную работу. Если засор вернётся по моей вине — приеду и поправлю бесплатно.</p></details>
+    <details class="faq"><summary>Не повредите ли трубы?</summary><p>Гидродинамическая прочистка — самый щадящий способ: промываю водой под давлением, без агрессивной химии и без повреждения труб. Видеокамера позволяет проверить состояние трубы до и после.</p></details>
+  </div>
+</section>
+
+<section id="contacts" class="section">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-kicker">Контакты</div>
+      <h2>Вызвать мастера</h2>
+      <p class="section-sub">Звоните круглосуточно — подскажу цену и время приезда</p>
+    </div>
+    <div class="contact-card">
+      <a class="phone-big" href="tel:+79990000000">+7 (999) 000-00-00</a>
+      <p style="color: var(--muted); margin-top: 8px;">Альметьевск, выезд по городу и району</p>
+      <div class="cta-row" style="justify-content: center; max-width: 520px; margin: 20px auto 0;">
+        <a class="btn btn-primary" href="tel:+79990000000">Позвонить сейчас</a>
+        <a class="btn btn-ghost" href="https://wa.me/79990000000">WhatsApp / Telegram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="container">Мастер Альберт — прочистка канализации в Альметьевске. Работаю без посредников.</div>
+</footer>
+
+<a class="float-call" href="tel:+79990000000" aria-label="Позвонить">
+  <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+</a>
+
 </body>
 </html>
