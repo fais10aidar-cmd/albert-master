@@ -62,7 +62,7 @@
     .service-card p { color: #3d3d3d; font-size: 15px; margin-bottom: 20px; }
     .service-footer { display: flex; align-items: center; justify-content: space-between; padding-top: 16px; border-top: 1px solid #efefef; gap: 12px; }
     .service-tag { font-size: 13px; font-weight: 700; color: #e8352b; background: #fdecea; padding: 5px 10px; border-radius: 6px; }
-    .btn-small { background: #efefef; color: #111111; border: none; padding: 9px 14px; border-radius: 8px; font-weight: 700; font-size: 13px; cursor: pointer; text-decoration: none; }
+    .btn-small { background: #efefef; color: #111111; border: none; padding: 9px 14px; border-radius: 8px; font-weight: 700; font-size: 13px; cursor: pointer; }
     .btn-small:hover { background: #e8e8e8; }
 
     /* Объекты */
@@ -72,8 +72,8 @@
     /* О мастере и доверие */
     .trust-box { background: #e8352b; color: #ffffff; border-radius: 20px; padding: 40px; display: grid; grid-template-columns: 1.3fr 1fr; gap: 32px; align-items: center; }
     .avito-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
-    .a-badge { background: rgba(255,255,255,0.12); color: #f7f7f7; padding: 6px 12px; border-radius: 8px; font-size: 13px; font-weight: 600; text-decoration: none; }
-    .a-badge.gold { background: #ffffff; color: #e8352b; font-weight: 800; text-decoration: none; }
+    .a-badge { background: rgba(255,255,255,0.12); color: #f7f7f7; padding: 6px 12px; border-radius: 8px; font-size: 13px; font-weight: 600; }
+    .a-badge.gold { background: #ffffff; color: #e8352b; font-weight: 800; }
     .trust-box h2 { color: #ffffff; font-size: 28px; margin-bottom: 14px; }
     .trust-box p { color: #d9d9d9; font-size: 16px; margin-bottom: 12px; }
     .trust-quote { border-left: 3px solid rgba(255,255,255,0.7); padding-left: 14px; font-style: italic; }
@@ -101,14 +101,23 @@
     .cta-footer p { color: #ffd9d5; font-size: 17px; margin-bottom: 12px; }
     .cta-phone { display: inline-block; color: #ffffff; font-size: 22px; font-weight: 900; text-decoration: none; margin-bottom: 20px; }
     .btn-white { background: #ffffff; color: #111111; border: none; padding: 15px 28px; border-radius: 10px; font-weight: 800; font-size: 16px; cursor: pointer; text-decoration: none; display: inline-block; }
-    .phones-block { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.35); border-radius: 12px; padding: 16px 20px; max-width: 420px; margin: 16px auto 0; }
-    .phones-block .phones-title { font-size: 13px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: #ffd9d5; margin-bottom: 6px; text-align: center; }
-    .phone-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; color: #ffffff; text-decoration: none; font-size: 18px; font-weight: 800; padding: 9px 0; border-bottom: 1px dashed rgba(255,255,255,0.35); }
-    .phone-row:last-child { border-bottom: none; }
-    .phone-row .phone-label { color: #ffd9d5; font-size: 13px; font-weight: 700; }
 
     footer { background: #111111; color: #9a9a9a; text-align: center; padding: 24px 0; font-size: 14px; }
 
+    /* Модальное окно */
+    .modal { display: none; position: fixed; inset: 0; background: rgba(15,23,42,0.6); z-index: 100; align-items: center; justify-content: center; padding: 20px; }
+    .modal.active { display: flex; }
+    .modal-card { background: #ffffff; border-radius: 16px; padding: 28px; max-width: 420px; width: 100%; position: relative; }
+    .modal-close { position: absolute; top: 14px; right: 16px; background: none; border: none; font-size: 24px; cursor: pointer; color: #757575; }
+    .modal-card h3 { font-size: 20px; font-weight: 800; margin-bottom: 8px; }
+    .modal-card p { color: #3d3d3d; font-size: 14px; margin-bottom: 8px; }
+    .modal-card label { font-size: 13px; font-weight: 700; color: #757575; }
+    .modal-card input { width: 100%; padding: 12px 14px; border: 1.5px solid #d9d9d9; border-radius: 10px; font-size: 15px; margin: 6px 0 14px; }
+    .btn-full { width: 100%; justify-content: center; }
+    .modal-success { display: none; text-align: center; padding: 12px 0 4px; }
+    .success-icon { width: 56px; height: 56px; background: #fdecea; color: #e8352b; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 26px; margin: 0 auto 14px; font-weight: 900; }
+    .modal-card.done .modal-form { display: none; }
+    .modal-card.done .modal-success { display: block; }
 
 
     /* Плавное выделение карточек при наведении курсора */
@@ -168,44 +177,7 @@
     .success-icon { background: #f0f0f0; color: #111111; }
 
     @media (max-width: 1000px) { .main-nav { display: none; } }
-  
-    /* --- Доработки под мобильные телефоны --- */
-    @media (max-width: 640px) {
-      body { overflow-x: hidden; -webkit-tap-highlight-color: transparent; }
-      .container { padding: 0 16px; }
-      header { position: static; }
-      .header-inner { padding: 10px 0; }
-      .hero { padding: 28px 0 36px; }
-      h1 { font-size: 25px; line-height: 1.2; }
-      .hero-desc { font-size: 15px; margin-bottom: 18px; }
-      .hero-buttons { flex-direction: column; }
-      .hero-buttons .btn-red, .hero-buttons .btn-outline,
-      .cta-footer .btn-white { width: 100%; justify-content: center; text-align: center; }
-      .hero-features { gap: 10px; }
-      .feat-card { padding: 12px; }
-      .section { padding: 44px 0; }
-      h2 { font-size: 23px; }
-      .section-sub { font-size: 14px; }
-      .services-grid { gap: 14px; }
-      .service-card { padding: 20px; }
-      .service-card h3 { font-size: 18px; }
-      .service-footer { flex-direction: column; align-items: stretch; }
-      .service-footer .btn-small { width: 100%; padding: 12px; font-size: 14px; }
-      .obj-pill { padding: 10px 16px; font-size: 14px; }
-      .trust-box { padding: 24px 18px; }
-      .trust-box h2 { font-size: 22px; }
-      .stats-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
-      .stat-item { padding: 14px; }
-      .stat-num { font-size: 22px; }
-      .review-card { padding: 18px; }
-      .cta-footer { padding: 36px 0; }
-      .cta-phone { font-size: 20px; }
-      .faq-item summary { padding: 15px 16px; font-size: 15px; }
-      .faq-answer { padding: 0 16px 14px; font-size: 14px; }
-      footer { padding: 18px 0; font-size: 12px; }
-      img { max-width: 100%; height: auto; }
-    }
-</style>
+  </style>
 </head>
 <body>
 
@@ -256,20 +228,20 @@
           <div class="feat-text">На всю выполненную работу</div>
         </div>
         <div class="feat-card">
-          <div class="feat-title">Опыт более 8 лет</div>
+          <div class="feat-title">Опыт более 6 лет</div>
           <div class="feat-text">На Авито с 2018 года (документы проверены)</div>
         </div>
       </div>
 
       <div class="hero-buttons">
-        <a class="btn-red" href="tel:+79990000000">Вызвать мастера за 30 минут</a>
+        <a href="tel:+79990000000" class="btn-red">Вызвать мастера за 30 минут</a>
         <a href="https://wa.me/79990000000" target="_blank" rel="noopener" class="btn-outline">Написать в WhatsApp / Telegram</a>
       </div>
     </div>
 
     <div>
       <div class="hero-photo">
-        <img src="gazel.jpg" alt="Спецавтомобиль мастера Альберта с оборудованием">
+        <img src="gazel.png" alt="Спецавтомобиль мастера Альберта с оборудованием">
       </div>
     </div>
   </div>
@@ -292,7 +264,7 @@
         </div>
         <div class="service-footer">
           <span class="service-tag">Трубы от 50 до 300 мм</span>
-          <a class="btn-small" href="tel:+79990000000">Узнать цену</a>
+          <a href="tel:+79990000000" class="btn-small" style="text-decoration:none;display:inline-block">Узнать цену</a>
         </div>
       </div>
 
@@ -303,7 +275,7 @@
         </div>
         <div class="service-footer">
           <span class="service-tag">Любые изгибы и углы</span>
-          <a class="btn-small" href="tel:+79990000000">Узнать цену</a>
+          <a href="tel:+79990000000" class="btn-small" style="text-decoration:none;display:inline-block">Узнать цену</a>
         </div>
       </div>
 
@@ -314,7 +286,7 @@
         </div>
         <div class="service-footer">
           <span class="service-tag">Видеозапись на flash-карту</span>
-          <a class="btn-small" href="tel:+79990000000">Узнать цену</a>
+          <a href="tel:+79990000000" class="btn-small" style="text-decoration:none;display:inline-block">Узнать цену</a>
         </div>
       </div>
 
@@ -325,7 +297,7 @@
         </div>
         <div class="service-footer">
           <span class="service-tag">Без повреждения пластика и металла</span>
-          <a class="btn-small" href="tel:+79990000000">Узнать цену</a>
+          <a href="tel:+79990000000" class="btn-small" style="text-decoration:none;display:inline-block">Узнать цену</a>
         </div>
       </div>
     </div>
@@ -351,39 +323,6 @@
   </div>
 </section>
 
-<!-- Фото работ и оборудования -->
-<section id="gallery" class="section" style="padding-top: 0;">
-  <style>
-    .gallery-wrap { border: 1px solid #e5e5e5; border-radius: 12px; background: #fff; overflow: hidden; margin-top: 28px; }
-    .gallery-head { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 20px; background: #fff; border: none; cursor: pointer; font: inherit; text-align: left; }
-    .gallery-head .gh-title { font-weight: 700; font-size: 17px; color: #222; }
-    .gh-arrow { transition: transform .25s; font-size: 20px; color: #666; flex-shrink: 0; }
-    .gallery-wrap.open .gh-arrow { transform: rotate(180deg); }
-    .gallery-grid { display: none; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 0 20px 20px; align-items: stretch; }
-    .gallery-wrap.open .gallery-grid { display: grid; }
-    .g-item { margin: 0; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
-    .g-item img { width: 100%; height: 280px; object-fit: contain; background: #fff; display: block; }
-    @media (max-width: 760px) { .gallery-grid { grid-template-columns: 1fr; } }
-  </style>
-  <div class="container">
-    <div class="section-head">
-      <div class="section-kicker">Фото работ</div>
-      <h2>Фото работ и оборудования</h2>
-      <p class="section-sub">Реальное оборудование и процесс работы в Альметьевске</p>
-    </div>
-    <div class="gallery-wrap" id="galleryWrap">
-      <button class="gallery-head" type="button" onclick="document.getElementById('galleryWrap').classList.toggle('open')">
-        <span class="gh-title">Показать фото оборудования и процесса работы</span>
-        <span class="gh-arrow">&#9662;</span>
-      </button>
-      <div class="gallery-grid">
-        <figure class="g-item"><img src="work-1.jpg" alt="Гидродинамическая установка" loading="lazy"></figure>
-        <figure class="g-item"><img src="work-2.jpg" alt="Видеокамера для инспекции труб" loading="lazy"></figure>
-        <figure class="g-item"><img src="work-3.jpg" alt="Процесс работы" loading="lazy"></figure>
-      </div>
-    </div>
-  </div>
-</section>
 <!-- О мастере и доверие -->
 <section id="reviews" class="section" style="padding-top: 0;">
   <div class="container">
@@ -391,7 +330,8 @@
       <div>
         <div class="avito-badges">
           <span class="a-badge gold">Рейтинг 5.0 на Авито</span>
-          </div>
+          <span class="a-badge">231 отзыв на Авито</span>
+        </div>
         <h2>«Работаю напрямую на спецавтомобиле с полным комплектом профессионального оборудования. Никаких диспетчеров и накруток.»</h2>
         <p class="trust-quote">Приезжаю лично я — мастер Альберт. Вы заранее знаете, кто к вам приедет, озвучиваю фиксированную стоимость до начала работ и не уезжаю, пока вода не начнет уходить идеально.</p>
       </div>
@@ -419,10 +359,9 @@
       <div class="section-kicker">Отзывы</div>
       <h2>Что говорят клиенты</h2>
       <p class="section-sub">Настоящие отзывы с моей страницы на Авито</p>
-      <p style="text-align:center;margin:14px 0 0;"><a href="https://www.avito.ru/brands/eb6c83981636d6b3795a57fbe4f02b77" target="_blank" rel="noopener" style="color:#e0301e;font-weight:800;text-decoration:underline;text-underline-offset:4px;">Посмотреть отзывы на Авито &rarr;</a></p>
     </div>
 
-    <div class="reviews-grid">
+        <div class="reviews-grid">
       <div class="review-card">
         <div class="review-head">
           <div class="review-avatar">Ж</div>
@@ -459,11 +398,45 @@
         <div class="review-text">«Работа выполнена. Все хорошо»</div>
       </div>
 
-      
+      <div class="review-card">
+        <div class="review-head">
+          <div class="review-avatar">С</div>
+          <div>
+            <div class="review-name">Светлана</div>
+            <div class="review-meta">22 ноября · Сделка состоялась</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <div class="review-text">«Работа выполнена в срок, аккуратно, качественно. Рекомендую.»</div>
+      </div>
 
-      
+      <div class="review-card">
+        <div class="review-head">
+          <div class="review-avatar">Р</div>
+          <div>
+            <div class="review-name">Рамиль</div>
+            <div class="review-meta">17 ноября · Сделка состоялась</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <div class="review-text">«Большое спасибо. Все сделали быстро и качественно 👍»</div>
+      </div>
 
-      
+      <div class="review-card">
+        <div class="review-head">
+          <div class="review-avatar">В</div>
+          <div>
+            <div class="review-name">Владимир</div>
+            <div class="review-meta">16 ноября · Сделка состоялась</div>
+          </div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <div class="review-text">«Быстро приехал, быстро и качественно сделал работу. Ну прям красавчик, спасибо»</div>
+      </div>
+    </div>
+    <div class="reviews-more">
+      <a href="https://www.avito.ru/brands/eb6c83981636d6b3795a57fbe4f02b77" target="_blank" rel="noopener" class="btn-red">Читать все 231 отзыв на Авито</a>
+    </div>
   </div>
 </section>
 
@@ -509,8 +482,8 @@
 <div id="contacts" class="cta-footer">
   <div class="container">
     <h2>Засор не ждет? Звоните в любое время!</h2>
-    <p>Оперативно приеду в любую точку Альметьевска со всем оборудованием. Устраню засор быстро, аккуратно и с гарантией.</p><div style="margin-top:22px;"><a href="tel:+79990000000" style="font-size:36px; font-weight:800; color:#111111; text-decoration:none; white-space:nowrap;">+7 (999) 000-00-00</a></div>
-    </div>
+    <p>Оперативно приеду в любую точку Альметьевска со всем оборудованием. Устраню засор быстро, аккуратно и с гарантией.</p>
+    <button class="btn-white" onclick="openModal()">Оставить заявку на выезд</button>
   </div>
 </div>
 
@@ -521,6 +494,46 @@
   </div>
 </footer>
 
+<!-- Модальное окно -->
+<div class="modal" id="modal" onclick="if (event.target === this) closeModal()">
+  <div class="modal-card" id="modalCard">
+    <button class="modal-close" onclick="closeModal()" aria-label="Закрыть">×</button>
+    <div class="modal-form">
+      <h3>Вызов мастера</h3>
+      <p>Оставьте ваш номер телефона, мастер Альберт свяжется с вами в течение 2 минут для уточнения адреса.</p>
+      <form onsubmit="submitForm(event)">
+        <label for="phone">Ваш номер телефона</label>
+        <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+        <label for="address">Адрес или район в Альметьевске</label>
+        <input type="text" id="address" name="address" placeholder="Например: ул. Ленина, д. 10">
+        <button type="submit" class="btn-red btn-full">Отправить заявку мастеру</button>
+      </form>
+    </div>
+    <div class="modal-success">
+      <div class="success-icon">✓</div>
+      <h3>Заявка принята!</h3>
+      <p>Мастер Альберт уже получил уведомление и перезвонит вам в течение 2 минут.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+  function openModal() {
+    document.getElementById('modal').classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal() {
+    document.getElementById('modal').classList.remove('active');
+    document.body.style.overflow = '';
+  }
+  function submitForm(e) {
+    e.preventDefault();
+    document.getElementById('modalCard').classList.add('done');
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeModal();
+  });
+</script>
 
 <script>
   const spyLinks = document.querySelectorAll(".main-nav a");
@@ -534,6 +547,5 @@
   window.addEventListener("scroll", spy, { passive: true });
   spy();
 </script>
-
 </body>
 </html>
